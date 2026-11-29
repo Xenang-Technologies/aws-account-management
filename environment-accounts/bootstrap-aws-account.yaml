@@ -260,6 +260,13 @@ Resources:
                             "Resource": "*",
                         },
                         {
+                            # Scheduled jobs (EventBridge Scheduler schedules that send
+                            # job messages to a service's <service>-jobs queue).
+                            "Effect": "Allow",
+                            "Action": ["scheduler:*"],
+                            "Resource": "*",
+                        },
+                        {
                             # In the main account this is what lets the `deploy` role apply
                             # this template to the environment accounts, through their
                             # `admin` roles (.github/workflows/environment-accounts-config.yaml).
