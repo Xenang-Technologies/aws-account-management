@@ -380,6 +380,7 @@ Resources:
               "sms-voice:DescribeVerifiedDestinationNumbers",
               "sms-voice:CreateVerifiedDestinationNumber",
               "sms-voice:SendDestinationNumberVerificationCode",
+              "sms-voice:SendTextMessage",
               "sms-voice:VerifyDestinationNumber"
             ],"Resource":"*"}
 
