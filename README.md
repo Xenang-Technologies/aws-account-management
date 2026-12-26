@@ -30,6 +30,9 @@ Record every account here when it is created, along with the email address used 
   * Dev Account
     * email: xenangadmin+aws.pivot.dev@gmail.com
     * account id: 246152664877
+  * Dev2 Account
+     * email: xnangadmin+aws.pivotpay.dev.two@gmail.com
+     * account id: 363577672228
 
 ## Logging into the AWS dashboard
 To log into the AWS dashboard for a particular project environment:
