@@ -10,5 +10,5 @@
 # Add an account here after bootstrapping it by hand (environment-accounts/README.md).
 accounts:
   - name: Pivot dev
-    accountId: "246152664877"
+    accountId: "363577672228"
     repository: pivotpay
